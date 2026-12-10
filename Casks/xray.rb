@@ -1,8 +1,8 @@
 cask "xray" do
-  version "0.1.12"
+  version "0.1.13"
   auto_updates true
-  url "https://github.com/impaktfull/xray/releases/download/v0.1.12/xRay-0.1.12.dmg"
-  sha256 "24279c323a4a6ec5dac09f9cbb1f90e9f650a854148ae5693a07e2a825b10a0d"
+  url "https://github.com/impaktfull/xray/releases/download/v0.1.13/xRay-0.1.13.dmg"
+  sha256 "9a3b3cc2c42799080b1613d1bfdba87bf676b40cf494f0e06113b55fb72f7543"
   name "xRay"
   desc "Desktop app for inspecting network calls, logs and key-value stores"
   homepage "https://github.com/impaktfull/xray"
